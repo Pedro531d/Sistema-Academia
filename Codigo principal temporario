@@ -193,7 +193,7 @@ int main (){
          if(achado!=-1){
           printf("Cliente encontrado!!\n");
             printf("Nome: %s",aluno[achado].nome);
-            printf("Telefone: %s\n",aluno[achado].telefone);
+            printf("Telefone: %s",aluno[achado].telefone);
             printf("Ultimo pagamento: %d/%d/%d\n",aluno[achado].Pagamento.dia,aluno[achado].Pagamento.mes,aluno[achado].Pagamento.ano);
             break;
          }else{
@@ -270,7 +270,7 @@ int main (){
             
              if(dias_passados>30){
               printf("Nome: %s",aluno[j].nome);
-              printf("Telefone: %s\n",aluno[j].telefone);
+              printf("Telefone: %s",aluno[j].telefone);
               printf("Ultimo pagamento: %d/%d/%d\n",aluno[j].Pagamento.dia,aluno[j].Pagamento.mes,aluno[j].Pagamento.ano);
              }
           }
